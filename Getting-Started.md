@@ -9,12 +9,14 @@ Here are some more detailed instructions on how to build / test / run the Quartz
 
     c) Set up your github credentials in jspm so that you can download the packages.
 
-    d) Install all the node packages that aurelia requires
+    d) Install all the node packages that aurelia requires. To do this, first change directories to the web folder that is under the Quartz.FeaturePack.NancyWebApi project. Then run (from a node command prompt) npm install
 
-    e) Install all the jspm packages that aurelia requires.
+    e) Install all the jspm packages that aurelia requires. From the same folder as in the previous step run (from a node command prompt) jspm install -y
 
 3. Start Visual Studio as administrator
 
 4. Set the Quartz.FeaturePack.CLI as the startup project 
 
-5. Press F5
+5. Press F5 and browse to http://localhost:8888/
+
+That should get things working but I'm really not happy with how much work it is to get this to work. I'll look at other frameworks or perhaps there's a way to package all of the aurelia dependencies nicely. If you can help, drop me a line: jay.vilalta@gmail.com
